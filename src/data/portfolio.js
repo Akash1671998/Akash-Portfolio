@@ -19,7 +19,9 @@ export const profile = {
   email: 'vishwakarma130akash@gmail.com',
   linkedin: 'https://linkedin.com/in/akash-vishwakarma-831335221',
   github: 'https://github.com/Akash1671998',
-  resumeUrl: '/Akash_Vishwakarma_Full_Stack_Developer.pdf',
+  // BASE_URL keeps this correct on GitHub Pages, where the site is served
+  // from /Akash-Portfolio/ rather than the domain root. It always ends in "/".
+  resumeUrl: `${import.meta.env.BASE_URL}Akash_Vishwakarma_Full_Stack_Developer.pdf`,
   avatarInitials: 'AV',
   tagline:
     'I build enterprise web applications that thousands of operational decisions run through every day.',
